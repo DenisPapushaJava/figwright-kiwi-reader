@@ -26,7 +26,7 @@ if (typeof version !== 'string' || !/^\d+\.\d+\.\d+$/.test(version)) {
 }
 
 await rm(target, { recursive: true, force: true });
-await mkdir(target, { recursive: true });
+await mkdir(join(target, '.github', 'assets'), { recursive: true });
 
 await Promise.all([
   cp(join(packageRoot, 'dist'), join(target, 'server'), { recursive: true }),
@@ -37,6 +37,10 @@ await Promise.all([
   cp(join(packageRoot, 'release', 'install.ps1'), join(target, 'install.ps1')),
   cp(join(packageRoot, 'release', 'uninstall.ps1'), join(target, 'uninstall.ps1')),
   cp(join(root, 'README.ru.md'), join(target, 'README.ru.md')),
+  cp(
+    join(root, '.github', 'assets', 'figlens-panel.png'),
+    join(target, '.github', 'assets', 'figlens-panel.png'),
+  ),
   cp(join(root, 'LICENSE'), join(target, 'LICENSE')),
 ]);
 
