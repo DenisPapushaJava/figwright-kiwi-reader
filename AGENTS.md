@@ -67,10 +67,11 @@ Figwright's moat is **grounding fidelity and generality** — how accurately and
 
 - **Branch and PR workflow is mandatory.** Start every feature, fix, refactor, test or documentation
   change from an up-to-date `main` in a dedicated branch (`feat/...`, `fix/...`, `docs/...`, and so
-  on). Keep one logical change per branch, push that branch, and merge it into `main` only through a
-  pull request after all required checks pass. Use squash merge so the validated PR title becomes
-  the single Conventional Commit on `main`. Do not commit or push routine development work directly
-  to `main`. The documented `pnpm release` commit and tag are the only standing exception because
+  on). Use these branch names without a `codex/` prefix. Keep one logical change per branch, push
+  that branch, and merge it into `main` only through a pull request after all required checks pass.
+  Use squash merge so the validated PR title becomes the single Conventional Commit on `main`.
+  Do not commit or push routine development work directly to `main`. The documented `pnpm release`
+  commit and tag are the only standing exception because
   that script intentionally runs from a clean `main`; any emergency exception must be explicitly
   requested and recorded. Keep the Conventional Commit PR title in English; write the PR
   description, rationale, validation notes and reviewer guidance in Russian.

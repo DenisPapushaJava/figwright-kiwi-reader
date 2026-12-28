@@ -33,7 +33,8 @@ To run your local build end-to-end, point your MCP client at the built server an
 All repository changes use a branch and pull request:
 
 1. Update `main` and create a dedicated branch named for the change, such as
-   `feat/browser-assets`, `fix/raster-cache`, or `docs/release-guide`.
+   `feat/browser-assets`, `fix/raster-cache`, or `docs/release-guide`. Use branch names without a
+   `codex/` prefix.
 2. Keep one logical feature or fix in the branch. Split unrelated work into another branch and PR.
 3. Run the required checks locally, push the branch, and open a PR into `main`.
 4. Merge only after CI is green. Use **Squash and merge** so the validated PR title becomes the
